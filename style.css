@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 600px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#result {
+  padding: 15px;
+  background: #f1f1f1;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#map {
+  height: 300px;
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#historyContainer {
+  margin-top: 15px;
+}
+
+.history-item {
+  display: inline-flex;
+  align-items: center;
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+.remove-btn {
+  display: inline-flex;
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: darkred;
+  color: #fff;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
